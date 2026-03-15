@@ -1,0 +1,21 @@
+# Java
+*.class
+bin/
+/exports/
+
+# Data Persistence (Local data should not be in Git ordinarily)
+# But for this school project, we might want to keep the base structure?
+# Actually, it's better to exclude them so the user starts fresh.
+*.dat
+
+# IDEs
+.project
+.classpath
+.settings/
+.vscode/
+.idea/
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store
